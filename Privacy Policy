@@ -1,0 +1,38 @@
+# Privacy Policy for Minewave Bot
+
+**Last Updated:** December 27, 2026
+
+This Privacy Policy explains what data **Minewave Bot** ("the Bot") accesses and stores to connect your Discord experience with Minecraft.
+
+---
+
+### 1. Information We Collect
+To run Minecraft-related commands and server integrations, the Bot may process or store:
+* **Discord Identifiers:** Discord User IDs, Server (Guild) IDs, and Channel IDs (for status channels, chat bridges, or server configs).
+* **Minecraft Identifiers:** Minecraft usernames and UUIDs (used for account linking, stats lookups, or whitelist/role syncing).
+* **Server Settings:** Configured Minecraft server IP/ports, status channel IDs, and bot preferences set by server admins.
+
+*We do **not** collect Minecraft passwords, Microsoft login tokens, IP addresses, or private Direct Messages.*
+
+---
+
+### 2. How We Use Information
+* Display live Minecraft server status, player counts, and in-game stats.
+* Link Discord accounts to Minecraft profiles and sync server roles or whitelists.
+* Relay messages or logs if configured by a server administrator.
+
+---
+
+### 3. Data Sharing
+We do **not** sell, rent, or share your data with third parties or advertisers. Public Minecraft profile data (usernames/UUIDs) is queried strictly through official or standard Minecraft status/profile APIs.
+
+---
+
+### 4. Data Retention & Deletion
+* Server configurations are deleted when the Bot is removed from your Discord server.
+* To unlink your Minecraft account or request deletion of your stored data, contact **[minewaveyt@gmail.com]**. Requests are completed within 7–14 days.
+
+---
+
+### 5. Changes & Contact
+We may update this policy as new features are added. Questions or deletion requests can be sent to **[minewaveyt@gmail.com]**.
